@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <style>
+        body {
+            background-color: #f4f4f9;
+        }
+        .product-details {
+            margin-top: 150px;
+            text-align: center;
+        }
+        .product-img {
+            max-width: 300px;
+            max-height: 300px;
+            margin: 0 auto;
+            display: block;
+        }
+        .stars {
+            color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top w-100 bg-dark">
+    <div class="container">
+      <span class="navbar-text me-3 text-white" id="userName"></span>
+      <button id="logoutBtn" class="btn btn-outline-danger">LogOut</button>
+      <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fs-5">
+          <li class="nav-item"><a class="nav-link active text-white" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Categories</a></li>
+        </ul>
+      </div>
+      <a class="nav-link" data-bs-toggle="offcanvas" href="#offcanvasExample">
+        <i class="fa-solid fa-cart-shopping text-white"></i>
+        <span class="text-white fs-5">Cart</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Offcanvas -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample">
+    <div class="offcanvas-body">
+      <div class="text-center" id="orderList"></div>
+      <hr>
+      <div class="text-center">
+        <h5>Total: <span id="totalPrice" style="color: #ff5722; font-size: 22px;">$0</span></h5>
+      </div>
+      <hr>
+      <div class="text-center">
+        <button class="btn btn-dark" id="confirmPurchase">Confirm Purchase</button>
+        <button class="btn btn-danger" id="cancelOrder">Cancel Order</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container product-details">
+    <h1 id="product-name"></h1>
+    <img id="product-image" class="product-img" src="" alt="Product Image">
+    <div class="stars mt-3 mb-3">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+    </div>
+    <p id="product-price" class="lead"></p>
+    <p id="product-description" class="text-muted"></p>
+
+    <button class="btn btn-light" onclick="window.history.back()">Back to products</button>
+    <button class="btn btn-dark m-2 aa">Buy</button>
+  </div>
+
+  <script>
+    
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+ <script src="./js/details.js"></script>
+</body>
+</html>
+

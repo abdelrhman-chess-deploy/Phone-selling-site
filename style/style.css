@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* navbar */
+.navbar {
+    background-color: #2F4F4F !important; /* Classic dark slate gray */
+}
+.color {
+    background-color: #2F4F4F !important;
+}
+
+/* carousel */
+.carousel-item img {
+    width: 100%;
+    height: 100vh; 
+    object-fit: cover; 
+}
+
+.carousel-caption {
+    background-color: #556B2F; /* Dark olive green */
+    border-radius: 30px;
+    bottom: 8rem;
+}
+.carousel-caption:hover {
+    background-color: #6B8E23;
+    transition: ease .7s;
+}
+.carousel-indicators button {
+    height: 30px !important;
+    width: 30px !important;
+    border-radius: 50% !important;
+    background-color: #2F4F4F !important;
+}
+.carousel-indicators button:hover {
+    background-color: #556B2F;
+}
+
+/* offcanvas */
+.orders-img {
+    width: 200px;
+    height: 250px;
+}
+.orders-img:hover {
+    transform: skew(-5deg);
+    transition: ease all 1s;
+}
+.order-price {
+    font-weight: bold;
+    color: #2E3D3D;
+}
+.total-price {
+    color: #4E5D5D;
+    font-weight: bold;
+}
+
+/* products */
+.text-header {
+    border-bottom: #4E5D5D solid 4px;
+}
+.stars {
+    color: #4E5D5D !important;
+}
+.stars:hover {
+    color: #2F4F4F;
+    transition: all ease .1s;
+    cursor: pointer;
+}
+.card {
+    overflow: hidden;
+}
+.card img {
+    height: 300px;
+}
+.card img:hover {
+    transform: scale(1.1);
+    transition: ease all 1s;
+}
+
+/* contact */
+.contact {
+    height: 60vh;
+    background-color: #556B2F;
+    background-attachment: fixed;
+}
+.contact button {
+    width: 200px;
+    border-radius: 0px 20px 20px 0px;
+}
+.input-contact {
+    border-radius: 0px;
+}
+
+/* bestselling */
+.aa {
+    margin-left: 130px !important;
+}
+.bestselling img {
+    overflow: hidden;
+}
+.bestselling img:hover {
+    transform: rotate(5deg) scale(1.1);
+    transition: ease all 1s;
+}
+.card img {
+    height: 207px;
+    width: 70%;
+    margin: auto;
+}
+
+/* contract */
+.contract h5 {
+    color: #8B0000; /* Classic dark red */
+}
+.accordion .accordion-button {
+    background-color: #2F4F4F !important;
+    color: white !important;
+    text-align: center !important;
+    display: flex;
+    justify-content: center;
+} 
+.accordion-button::after {
+    display: none;
+}
+services {
+    margin-top: 150px;
+}
+
+/* footer */
+footer {
+    background-color: #2F4F4F;
+    color: white;
+}
+.social {
+    text-align: center;
+}
+.social a {
+    color: white;
+    font-size: 24px;
+    margin: 0 15px;
+    text-decoration: none;
+}
+.social a:hover {
+    color: #ddd;
+}
+
+/* more */
+.btn-dark {
+    background-color: #2F4F4F;
+}
+.btn-dark:hover {
+    background-color: #556B2F;
+    border-radius: 20px;
+    transition: 1s ease all;
+}
+
+.myicon {
+    color: #556B2F;
+    font-size: 30px;
+}
+.text-color {
+    color: #808080;
+}

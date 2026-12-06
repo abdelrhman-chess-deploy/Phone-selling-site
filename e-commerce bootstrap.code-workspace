@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../../bootstarp/lab2"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "e-commerce bootstrap"
+  }
+}
